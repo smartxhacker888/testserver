@@ -100,5 +100,3 @@ tail -f /dev/null\n\
 fi' > /start.sh && chmod +x /start.sh
 
 CMD ["/start.sh"]
-
-Isme me khud ka id pass set kr skta hu ?
